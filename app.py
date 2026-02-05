@@ -40,13 +40,13 @@ class CorrelationSelector(BaseEstimator, TransformerMixin):
 @st.cache_resource
 def load_model():
     return joblib.load(
-        r"C:\Users\shaho\OneDrive\Desktop\ML Parctice\ML_Project - Copy\car_price_pipeline.pkl"
+        "car_price_pipeline.pkl"
     )
 
 @st.cache_resource
 def load_all_columns():
     return joblib.load(
-        r"C:\Users\shaho\OneDrive\Desktop\ML Parctice\ML_Project - Copy\input_columns.pkl"
+        "input_columns.pkl"
     )
 
 model = load_model()
@@ -141,3 +141,4 @@ if st.button("Predict Price 💰"):
     except Exception as e:
         st.error("Prediction failed due to pipeline mismatch.")
         st.exception(e)
+
